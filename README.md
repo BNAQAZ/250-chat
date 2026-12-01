@@ -1,6 +1,6 @@
 # 250
 
-<img src="250-Mac/Resources/250-mark.png" alt="250 应用图标" width="88" height="88">
+<img src="Resources/250-mark.png" alt="250 应用图标" width="88" height="88">
 
 250 是面向 Mac、iPhone 和 iPad 的原生聊天客户端。Mac 界面使用 AppKit，iPhone 和 iPad 界面使用 UIKit。应用通过 URLSession 连接网站，使用网站管理员提供的账号登录。[250 网站](https://chat.njdxzzz.com/)
 
